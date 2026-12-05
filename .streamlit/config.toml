@@ -1,0 +1,20 @@
+[theme]
+base = "light"
+primaryColor = "#924634"
+backgroundColor = "#F0E8DA"
+secondaryBackgroundColor = "#E4D9C8"
+textColor = "#273C35"
+font = "Manrope:https://fonts.googleapis.com/css2?family=Manrope:wght@400..700&display=swap, sans-serif"
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+baseRadius = "5px"
+buttonRadius = "5px"
+borderColor = "#BCAF98"
+showWidgetBorder = true
+dataframeBorderColor = "#BCAF98"
+dataframeHeaderBackgroundColor = "#E4D9C8"
+dataframeHeaderTextColor = "#273C35"
+chartCategoricalColors = ["#924634", "#273C35", "#BF806B", "#52796D", "#92AA9B"]
+
+[theme.sidebar]
+backgroundColor = "#E4D9C8"
+secondaryBackgroundColor = "#F0E8DA"
